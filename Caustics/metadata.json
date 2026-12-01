@@ -1,0 +1,18 @@
+{
+  "name": "Caustics",
+  "description": "Sphere seen through shallow water: a refracted seabed and dancing caustic light.",
+  "translations": [
+    {
+      "pt_BR": {
+        "name": "Cáusticas",
+        "description": "Esfera vista através de água rasa: um fundo refratado e luz cáustica em movimento."
+      }
+    }
+  ],
+  "license-spdx": "LGPL-3.0-or-later",
+  "author": {
+    "name": "Push X!",
+    "email": "pushx.br@gmail.com",
+    "website": "https://tinyurl.com/pushxlinks"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Risograph",
+  "description": "Misregistered fluorescent ink layers on warm paper, with halftone dots, flat color, and paper grain.",
+  "translations": [
+    {
+      "pt_BR": {
+        "name": "Risografia",
+        "description": "Camadas de tinta fluorescente fora de registro sobre papel quente, com retícula, cores chapadas e granulação de papel."
+      }
+    }
+  ],
+  "license-spdx": "LGPL-3.0-or-later",
+  "author": {
+    "name": "Push X!",
+    "email": "pushx.br@gmail.com",
+    "website": "https://tinyurl.com/pushxlinks"
+  }
+}

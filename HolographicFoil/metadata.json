@@ -1,0 +1,18 @@
+{
+  "name": "Holographic Foil",
+  "description": "Foil card whose rainbow shifts with a fake view angle, like a holographic trading card.",
+  "translations": [
+    {
+      "pt_BR": {
+        "name": "Folha Holográfica",
+        "description": "Card laminado cujo arco-íris muda com um ângulo de visão simulado, como uma carta holográfica."
+      }
+    }
+  ],
+  "license-spdx": "LGPL-3.0-or-later",
+  "author": {
+    "name": "Push X!",
+    "email": "pushx.br@gmail.com",
+    "website": "https://tinyurl.com/pushxlinks"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Embroidery",
+  "description": "Cloth sphere whose picture is redrawn as stitch dashes aimed along the luminance gradient.",
+  "translations": [
+    {
+      "pt_BR": {
+        "name": "Bordado",
+        "description": "Esfera de tecido cuja imagem é refeita em pontos de linha alinhados ao gradiente de luminância."
+      }
+    }
+  ],
+  "license-spdx": "LGPL-3.0-or-later",
+  "author": {
+    "name": "Push X!",
+    "email": "pushx.br@gmail.com",
+    "website": "https://tinyurl.com/pushxlinks"
+  }
+}
